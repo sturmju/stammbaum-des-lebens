@@ -82,8 +82,9 @@ Then open http://localhost:8000/ in your browser.
 
 [`entstehung.html`](entstehung.html) documents the entire iterative creation process — from the initial prompt through layout algorithms, biomass spindles, 50k-species data integration, fisheye/edge-bundling experiments, and mobile/iPad calibration tests.
 
-## Licensing & Attribution
+## Author, Licensing & Attribution
 
+- **Author:** Jürgen Sturm — https://jsturm.de/
 - **Source code** (`index.html`, `entstehung.html`): licensed under the **MIT License** — see [`LICENSE`](LICENSE).
 - **Taxonomic dataset** (`stammbaum-daten/meta.json`, `chunks/`, `search/`): compiled from the **GBIF Backbone Taxonomy** (CC BY 4.0), **Paleobiology Database (PBDB)** (CC BY 4.0), and **German Wikipedia** (CC BY-SA 4.0) — shared under **CC BY-SA 4.0**.
 - **Thumbnails** (`stammbaum-daten/thumbs/`): 344 photos from **Wikimedia Commons**, each under its own free license (Public Domain, CC0, CC BY, CC BY-SA, GFDL). Complete per-file credits are listed in [`ATTRIBUTION.md`](ATTRIBUTION.md) and inside the app's *Impressum & Quellen* dialog.
