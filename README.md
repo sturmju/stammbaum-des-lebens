@@ -2,15 +2,13 @@
 
 An interactive, zero-dependency web application exploring **4 billion years of evolution** — from LUCA and early RNA/DNA all the way to modern life and **50,180 species & 5,391 fossils** — built as a pure static HTML/JS/SVG app that runs directly in any browser (desktop, tablet, and mobile).
 
+**Live Demo:**
+- **Interactive Tree of Life:** https://sturmju.github.io/stammbaum-des-lebens/
+- **Making-of & Development Log:** https://sturmju.github.io/stammbaum-des-lebens/entstehung.html
+
 > **Language note:** The interactive app UI, species names, and the included making-of documentation are in **German** (*Stammbaum des Lebens*).
 
 ![Desktop overview of the interactive Tree of Life](stammbaum-daten/making-of/19-rand-symmetrisch-desktop.webp)
-
-## Live Demo (GitHub Pages)
-
-Once GitHub Pages is enabled for this repository:
-- **Interactive Tree of Life:** https://sturmju.github.io/stammbaum-des-lebens/
-- **Making-of & Development Log:** https://sturmju.github.io/stammbaum-des-lebens/entstehung.html
 
 ## Highlights
 
