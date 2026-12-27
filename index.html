@@ -951,7 +951,7 @@ body.light .mob-info-btn { color: #fff; }
         <h3>Bildnachweise (Wikimedia Commons · CC-Lizenzen)</h3>
         <p>Alle verwendeten Fotos stammen aus <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> / Wikipedia und stehen unter freien Creative-Commons-Lizenzen (v. a. CC BY-SA 4.0, CC BY 3.0/2.0) oder sind gemeinfrei (Public Domain). Der genaue Urheber, die Lizenz und der Link zur Originaldatei werden sowohl direkt unter jedem geöffneten Vollbild als auch vollständig in der folgenden Liste genannt:</p>
         <details class="attr-details" id="attrDetails">
-          <summary>Vollständige Bildnachweise aller 344 Fotos anzeigen ▾</summary>
+          <summary>Vollständige Bildnachweise aller 345 Fotos anzeigen ▾</summary>
           <div id="attrList" class="attr-list">Lade Bildnachweise …</div>
         </details>
       </section>
@@ -1731,10 +1731,24 @@ body.light .mob-info-btn { color: #fff; }
     },
     {
       id: 'elephants', parent: 'placentals', mya: 60, group: 'mammal', emoji: '🐘', major: false,
-      name: 'Rüsseltiere', sci: 'Proboscidea',
+      name: 'Rüsseltiere (Afrotheria)', sci: 'Proboscidea',
       key: 'Rüssel & Stoßzähne',
       desc: 'Kluge, hochsoziale Pflanzenfresser mit großem Gedächtnis – einst weltweit verbreitet, inkl. Mammuts und Mastodons.',
       fact: 'Ein Elefantenrüssel enthält rund 40.000 Muskeln – damit kann er Bäume ausreißen und einzelne Grashalme greifen.'
+    },
+    {
+      id: 'laurasiatheria', parent: 'placentals', mya: 82, group: 'mammal', emoji: '🐾', badge: false, major: true,
+      name: 'Laurasiatheria (Huftiere, Raubtiere & Fledermäuse)', sci: 'Laurasiatheria',
+      key: 'Nordkontinent-Säuger: Wale, Raubtiere, Huftiere',
+      desc: 'Entstanden auf dem alten Nordkontinent Laurasia – vereint genetisch so unterschiedliche Gruppen wie Wale, Pferde, Raubtiere, Fledermäuse und Igel.',
+      fact: 'Wale und Flusspferde gehören in diese Überordnung und sind enger mit Hirschen und Kühen verwandt als mit Seekühen!'
+    },
+    {
+      id: 'euarchontoglires', parent: 'placentals', mya: 85, group: 'human', emoji: '🧬', badge: false, major: true,
+      name: 'Euarchontoglires (Primaten & Nager)', sci: 'Euarchontoglires',
+      key: 'Gemeinsame Linie von Mensch, Affen & Nagern',
+      desc: 'Die große Säuger-Überordnung, zu der Primaten (und damit wir Menschen) zusammen mit Nagetieren und Hasen gehören.',
+      fact: 'Deshalb sind Mäuse genetisch enger mit uns Menschen verwandt als Hunde, Katzen oder Pferde!'
     },
     {
       id: 'mammoth', parent: 'elephants', mya: 5.0, endMya: 0.004, group: 'mammal', emoji: '🦣', major: false,
@@ -1751,7 +1765,7 @@ body.light .mob-info-btn { color: #fff; }
       fact: 'Elefanten sind erstaunlicherweise näher mit Seekühen und kleinen Klippschliefern verwandt als mit Nashörnern!'
     },
     {
-      id: 'whales_hoofed', parent: 'placentals', mya: 64, group: 'mammal', emoji: '🐋', major: false,
+      id: 'whales_hoofed', parent: 'laurasiatheria', mya: 64, group: 'mammal', emoji: '🐋', major: false,
       name: 'Paarhufer & Wale', sci: 'Artiodactyla',
       key: 'Vom Land zurück ins Meer!',
       desc: 'Hirsche, Rinder, Giraffen, Nilpferde – und Wale! Vor ca. 50 Mio. Jahren kehrten wolfsähnliche Ufertiere (Pakicetus) zurück ins Meer.',
@@ -1772,21 +1786,21 @@ body.light .mob-info-btn { color: #fff; }
       fact: 'Der Blauwal ist das größte und schwerste Tier, das jemals auf der Erde gelebt hat – größer als jeder Dinosaurier!'
     },
     {
-      id: 'carnivores', parent: 'placentals', mya: 56, group: 'mammal', badge: true, emoji: '🐺', major: true,
+      id: 'carnivores', parent: 'laurasiatheria', mya: 56, group: 'mammal', badge: true, emoji: '🐺', major: true,
       name: 'Raubtiere (Hunde, Katzen, Bären)', sci: 'Carnivora',
       key: 'Reißgebiss & Jagdintelligenz',
       desc: 'Wölfe, Hunde, Löwen, Hauskatzen, Bären, Füchse, Marder und Robben – perfektionierte Jäger an Land und im Wasser.',
       fact: 'Der Haushund ist das älteste Haustier des Menschen: Wölfe schlossen sich uns schon vor mindestens 15.000 Jahren an.'
     },
     {
-      id: 'bats', parent: 'placentals', mya: 60, group: 'mammal', badge: false, emoji: '🦇', major: false,
+      id: 'bats', parent: 'laurasiatheria', mya: 60, group: 'mammal', badge: false, emoji: '🦇', major: false,
       name: 'Fledermäuse', sci: 'Chiroptera',
       key: 'Aktiver Flug & Ultraschall-Sonar',
       desc: 'Die einzigen Säugetiere, die wirklich aktiv fliegen können – mit Flughäuten zwischen extrem verlängerten Fingern.',
       fact: 'Etwa jede fünfte Säugetierart der Welt ist eine Fledermaus (~1.400 Arten)!'
     },
     {
-      id: 'rodents', parent: 'placentals', mya: 64, group: 'mammal', badge: true, emoji: '🐹', major: true,
+      id: 'rodents', parent: 'euarchontoglires', mya: 64, group: 'mammal', badge: true, emoji: '🐹', major: true,
       name: 'Nagetiere (Maus, Meerschweinchen)', sci: 'Rodentia',
       key: 'Nachwachsende Nagezähne',
       desc: 'Mäuse, Eichhörnchen, Biber, Hamster, Capybaras und Meerschweinchen – mit über 2.500 Arten die erfolgreichste Säugetier-Ordnung!',
@@ -1795,7 +1809,7 @@ body.light .mob-info-btn { color: #fff; }
 
     // --- PRIMATEN & MENSCH ---
     {
-      id: 'primates', parent: 'placentals', mya: 65, group: 'human', emoji: '🐒', badge: true, major: true,
+      id: 'primates', parent: 'euarchontoglires', mya: 65, group: 'human', emoji: '🐒', badge: true, major: true,
       name: 'Primaten', sci: 'Primates',
       key: 'Greifhände, Fingernägel & 3D-Sehen',
       desc: 'Entstanden in den Baumkronen kurz vor oder rund um das Dino-Aussterben: nach vorn gerichtete Augen, geschickte Hände und große Gehirne.',
@@ -1978,14 +1992,14 @@ body.light .mob-info-btn { color: #fff; }
       desc: "Fächerförmige Blätter, die im Herbst goldgelb leuchten – schon zur Dinosaurierzeit gab es fast identische Ginkgowälder.",
       fact: "Sechs Ginkgo-Bäume in Hiroshima überlebten 1945 weniger als 2 km vom Explosionszentrum und treiben noch heute aus!" },
     { id: "pine_spruce", parent: "conifers", mya: 210, group: "plant", badge: false, emoji: "🌲", major: false, tier: 3,
-      name: "Kiefern, Fichten & Tannen", sci: "Pinaceae",
-      key: "Gigantische Nadelwälder (Taiga)",
-      desc: "Bilden rund um die Nordhalbkugel den größten zusammenhängenden Wald-Gürtel der Erde.",
+      name: "Kieferngewächse (Pinaceae)", sci: "Pinaceae",
+      key: "Kiefern, Tannen, Fichten, Lärchen & Zedern",
+      desc: "Bilden rund um die Nordhalbkugel den größten zusammenhängenden Wald-Gürtel der Erde (Taiga & Gebirgswälder).",
       fact: "Die Grannen-Kiefer „Methuselah“ in Kalifornien keimte vor über 4.850 Jahren – älter als die Pyramiden!" },
     { id: "sequoia", parent: "conifers", mya: 190, endMya: 0, group: "plant", emoji: "🪵", major: false, tier: 3,
-      name: "Mammutbäume (Sequoia)", sci: "Cupressaceae (Sequoioideae)",
-      key: "Höchste & schwerste Bäume der Welt",
-      desc: "Riesige, feuerfeste Urwald-Giganten – ihre dicke Rinde schützt sie vor Waldbränden, deren Hitze sogar ihre Zapfen öffnet.",
+      name: "Mammutbäume & Zypressen", sci: "Cupressaceae",
+      key: "Höchste Bäume, Zypressen & Wacholder",
+      desc: "Umfasst die riesigen, feuerfesten Mammutbäume genauso wie Zypressen, Lebensbäume (Thuja) und Wacholder.",
       fact: "Der höchste Baum der Erde („Hyperion“, Küstenmammutbaum) ist 116 Meter hoch – höher als die Münchner Frauenkirche!" },
     { id: "magnolia", parent: "flowering", mya: 130, endMya: 0, group: "plant", emoji: "🪷", major: false, tier: 3,
       name: "Seerosen & Magnolien", sci: "Nymphaeales & Magnoliidae",
@@ -2242,22 +2256,32 @@ body.light .mob-info-btn { color: #fff; }
       key: "Schnellster Zweibeiner (70 km/h)",
       desc: "Die urtümlichste heute lebende Vogelgruppe – sie gaben das Fliegen auf und wurden schnelle Läufer.",
       fact: "Ein einziges Straußenei wiegt ~1,5 kg – so viel wie etwa 24 Hühnereier!" },
-    { id: "penguin", parent: "birds", mya: 62, endMya: 0, group: "dino", emoji: "🐧", major: false, tier: 3,
+    { id: "waterbirds", parent: "birds", mya: 66, group: "dino", emoji: "🌊", major: false, tier: 3,
+      name: "Wasser- & Seevögel", sci: "Aequorlitornithes",
+      key: "Pinguine, Albatrosse, Möwen & Störche",
+      desc: "Große Hauptlinie moderner Wasservögel – von antarktischen Tauchprofis bis zu Ozean-Seglern mit 3,5 m Spannweite.",
+      fact: "Genetische Analysen zeigen, dass Pinguine eng mit Albatrossen und Sturmvögeln verwandt sind!" },
+    { id: "landbirds", parent: "birds", mya: 65, group: "dino", emoji: "🪶", major: false, tier: 3,
+      name: "Landvögel (Telluraves)", sci: "Telluraves & Columbaves",
+      key: "Greifvögel, Eulen, Papageien, Singvögel & Tauben",
+      desc: "Die artenreichste Vogelgruppe überhaupt – vereint fast alle baumbewohnenden Landvögel von Adlern bis zu Kolibris und Singvögeln.",
+      fact: "Über drei Viertel aller heutigen Vogelarten gehören zu dieser großen Landvogel-Linie!" },
+    { id: "penguin", parent: "waterbirds", mya: 62, endMya: 0, group: "dino", emoji: "🐧", major: false, tier: 3,
       name: "Pinguine", sci: "Sphenisciformes",
       key: "Flügel wurden zu Profi-Flossen",
       desc: "Fliegen unter Wasser statt in der Luft: Kaiserpinguine tauchen über 500 Meter tief und brüten im antarktischen Winter bei −50 °C!",
       fact: "Pinguine entstanden schon kurz nach dem Aussterben der großen Dinosaurier – Urzeit-Pinguine wurden bis zu 2 Meter groß!" },
-    { id: "eagle_owl", parent: "birds", mya: 58, group: "dino", badge: false, emoji: "🦉", major: false, tier: 3,
+    { id: "eagle_owl", parent: "landbirds", mya: 58, group: "dino", badge: false, emoji: "🦉", major: false, tier: 3,
       name: "Adler, Falke & Eule", sci: "Accipitriformes & Strigiformes",
       key: "Lautloser Flug & 320 km/h Sturzflug",
       desc: "Eulen fliegen dank gezackter Federkanten völlig geräuschlos; der Wanderfalke ist im Sturzflug das schnellste Tier der Erde!",
       fact: "Eulen können ihre Augen nicht drehen – dafür drehen sie ihren Kopf um unglaubliche 270 Grad!" },
-    { id: "parrot_crow", parent: "birds", mya: 55, group: "dino", badge: false, emoji: "🦜", major: false, tier: 3,
+    { id: "parrot_crow", parent: "landbirds", mya: 55, group: "dino", badge: false, emoji: "🦜", major: false, tier: 3,
       name: "Papageien & Raben/Krähen", sci: "Psittaciformes & Corvidae",
       key: "Schlauste Vögel der Erde!",
       desc: "Neukaledonische Krähen bauen Haken-Werkzeuge, merken sich menschliche Gesichter und lösen mehrstufige Rätsel so gut wie Menschenaffen!",
       fact: "Obwohl ihre Gehirne winzig sind, packen Raben und Papageien dort doppelt so viele Nervenzellen pro Gramm wie Säugetiere!" },
-    { id: "songbird_humming", parent: "birds", mya: 52, group: "dino", badge: false, emoji: "🐦", major: false, tier: 3,
+    { id: "songbird_humming", parent: "landbirds", mya: 52, group: "dino", badge: false, emoji: "🐦", major: false, tier: 3,
       name: "Singvögel & Kolibris", sci: "Passeriformes & Trochilidae",
       key: "Über 6.500 Arten · Gesang & Schwirrflug",
       desc: "Spatz, Amsel, Rotkehlchen und winzige Kolibris, die bis zu 80-mal pro Sekunde mit den Flügeln schlagen und rückwärts fliegen!",
@@ -2302,7 +2326,7 @@ body.light .mob-info-btn { color: #fff; }
       key: "Enger mit dem Mammut verwandt!",
       desc: "Etwas kleiner als sein afrikanischer Cousin mit rundem Rücken – und genetisch tatsächlich näher mit dem Wollhaarmammut verwandt als mit dem Afrikanischen Elefanten!",
       fact: "Asiatische Elefanten sind seit über 4.000 Jahren kulturell eng mit dem Menschen verbunden." },
-    { id: "horse_rhino", parent: "placentals", mya: 56, group: "mammal", badge: false, emoji: "🐎", major: false, tier: 3,
+    { id: "horse_rhino", parent: "laurasiatheria", mya: 56, group: "mammal", badge: false, emoji: "🐎", major: false, tier: 3,
       name: "Pferde, Zebras & Nashörner", sci: "Perissodactyla (Unpaarhufer)",
       key: "Laufen auf einer einzigen Zehe!",
       desc: "Pferde laufen im Grunde auf einem einzigen gewaltigen Mittelfinger-Nagel (dem Huf) – perfekt für offene Grassteppen!",
@@ -2352,7 +2376,7 @@ body.light .mob-info-btn { color: #fff; }
       key: "Einziehbare Krallen & 110 km/h Sprint",
       desc: "Perfektionierte Schleichjäger – alle Hauskatzen weltweit (~600 Mio.) stammen von der afrikanischen Falbkatze ab.",
       fact: "Ein Gepard beschleunigt in 3 Sekunden von 0 auf 100 km/h – schneller als ein Sportwagen!" },
-    { id: "rabbits", parent: "placentals", mya: 62, endMya: 0, group: "mammal", emoji: "🐇", major: false, tier: 3,
+    { id: "rabbits", parent: "euarchontoglires", mya: 62, endMya: 0, group: "mammal", emoji: "🐇", major: false, tier: 3,
       name: "Hasen & Kaninchen", sci: "Lagomorpha",
       key: "Nahe Cousins der Nagetiere",
       desc: "Keine echten Nagetiere, sondern ihre nächste Schwestergruppe – erkennbar an den zwei kleinen Stiftzähnen hinter den Schneidezähnen.",
@@ -2435,18 +2459,23 @@ body.light .mob-info-btn { color: #fff; }
       desc: "Im Karbon wuchsen seine Verwandten (Calamites) bis zu 30 Meter hoch – heute noch als „Zinnkraut“ an Feldrändern.",
       fact: "Seine Stängel enthalten winzige Kiesel-Kristalle – früher scheuerte man damit Zinntöpfe blitzblank!" },
     { id: "waldkiefer", parent: "pine_spruce", mya: 140, endMya: 0, group: "plant", emoji: "🌲", major: false, tier: 4,
-      name: "Waldkiefer & Grannen-Kiefer", sci: "Pinus",
-      key: "Älteste Bäume der Welt (~4.850 J.)",
-      desc: "Anspruchslose Nadelbäume mit langen paarweisen Nadeln – besiedeln Sandböden, Gebirge und den hohen Norden.",
+      name: "Kiefern (z. B. Waldkiefer)", sci: "Pinus",
+      key: "123 Arten · älteste Bäume (~4.850 J.)",
+      desc: "Anspruchslose Nadelbäume mit langen gebündelten Nadeln – besiedeln Sandböden, Gebirge und den hohen Norden.",
       fact: "Die Grannen-Kiefer „Methuselah“ in Kalifornien ist über 4.850 Jahre alt – der älteste bekannte Einzelbaum der Erde!" },
-    { id: "fichte_tanne", parent: "pine_spruce", mya: 130, endMya: 0, group: "plant", emoji: "🎄", major: false, tier: 4,
-      name: "Gemeine Fichte & Weißtanne", sci: "Picea abies & Abies alba",
-      key: "Wälder Europas & der Taiga",
-      desc: "Fichten („sticht“) und Tannen („weich“) bilden gewaltige Wälder von den Alpen bis nach Sibirien.",
+    { id: "tannen", parent: "pine_spruce", mya: 135, endMya: 0, group: "plant", emoji: "🌲", major: false, tier: 4,
+      name: "Tannen (z. B. Weißtanne)", sci: "Abies",
+      key: "48 Arten · weiche Nadeln & aufrechte Zapfen",
+      desc: "Eigenständige Gattung (Abies) mit weichen, nicht stechenden Nadeln und aufrecht stehenden Zapfen, die am Baum zerfallen – darunter Weißtanne und Nordmanntanne.",
+      fact: "Tannenzapfen findet man nie als Ganzes auf dem Waldboden – sie zerfallen schon oben in der Krone! Was am Boden liegt, sind fast immer Fichtenzapfen." },
+    { id: "fichten", parent: "pine_spruce", mya: 125, endMya: 0, group: "plant", emoji: "🎄", major: false, tier: 4,
+      name: "Fichten (z. B. Gemeine Fichte)", sci: "Picea",
+      key: "42 Arten · spitze Nadeln & hängende Zapfen",
+      desc: "Eigenständige Gattung (Picea) mit spitzen Nadeln („Fichte sticht“) und hängenden Zapfen – bildet gewaltige Wälder von den Alpen bis Sibirien.",
       fact: "In Schweden steht „Old Tjikko“, eine Fichte, deren Wurzelsystem durch Ableger rund 9.550 Jahre alt ist!" },
     { id: "laerche", parent: "pine_spruce", mya: 90, endMya: 0, group: "plant", emoji: "🍂", major: false, tier: 4,
-      name: "Europäische Lärche", sci: "Larix decidua",
-      key: "Nadelbaum, der Nadeln abwirft!",
+      name: "Lärchen (z. B. Europ. Lärche)", sci: "Larix",
+      key: "13 Arten · Nadelbaum mit Laubfall!",
       desc: "Färbt die Alpenhänge im Herbst leuchtend goldgelb und wirft im Winter als einziger heimischer Nadelbaum alle Nadeln ab.",
       fact: "Ihr extrem harzreiches Holz ist so wetterfest, dass damit seit Jahrhunderten Alpen-Dächer und Venedigs Pfähle gebaut wurden." },
     { id: "weizen_roggen", parent: "grasses", mya: 15, endMya: 0, group: "plant", emoji: "🌾", major: false, tier: 4,
@@ -2789,12 +2818,12 @@ body.light .mob-info-btn { color: #fff; }
       key: "15 m lang · 2-m-Segel & Schwimmschwanz!",
       desc: "Der längste bekannte Raubdinosaurier überhaupt – lebte in riesigen Flussdeltas Nordafrikas und jagte 8-Meter-Sägefische!",
       fact: "Das allererste Spinosaurus-Skelett stand im Münchner Museum – und wurde leider 1944 im Zweiten Weltkrieg zerstört." },
-    { id: "dodo", parent: "birds", mya: 26, endMya: 0.00036, group: "dino", emoji: "🦤", major: false, tier: 4,
+    { id: "dodo", parent: "landbirds", mya: 26, endMya: 0.00036, group: "dino", emoji: "🦤", major: false, tier: 4,
       name: "Dodo † (1662)", sci: "Raphus cucullatus",
       key: "Riesentaube von Mauritius",
       desc: "Eine 1 Meter große, flugunfähige Taube ohne natürliche Feinde – wurde weniger als 100 Jahre nach der Entdeckung der Insel ausgerottet.",
       fact: "Der Dodo wurde zum weltweiten Symbol dafür, wie verletzlich Insel-Arten durch eingeschleppte Tiere und Menschen sind." },
-    { id: "albatros_storch", parent: "birds", mya: 45, endMya: 0, group: "dino", emoji: "🦩", major: false, tier: 4,
+    { id: "albatros_storch", parent: "waterbirds", mya: 45, endMya: 0, group: "dino", emoji: "🦩", major: false, tier: 4,
       name: "Albatros, Flamingo & Weißstorch", sci: "Diomedeidae & Phoenicopteridae",
       key: "3,5 m Spannweite · 10.000 km ohne Flügelschlag!",
       desc: "Wanderalbatrosse gleiten stundenlang über Ozeanwellen fast ohne Muskelkraft; Flamingos bekommen ihre rosa Farbe durch Krebschen im Futter!",
@@ -2839,7 +2868,7 @@ body.light .mob-info-btn { color: #fff; }
       key: "Beuteltier, das aussah wie ein Wolf!",
       desc: "Ein verblüffendes Beispiel für konvergente Evolution: Obwohl er ein naher Cousin des Kängurus war, sah er aus wie ein gestreifter Wolf!",
       fact: "Der letzte bekannte Beutelwolf starb 1936 im Zoo von Hobart (Tasmanien) – es existieren noch kurze Schwarz-Weiß-Filmaufnahmen." },
-    { id: "igel_maulwurf", parent: "placentals", mya: 62, endMya: 0, group: "mammal", emoji: "🦔", major: false, tier: 4,
+    { id: "igel_maulwurf", parent: "laurasiatheria", mya: 62, endMya: 0, group: "mammal", emoji: "🦔", major: false, tier: 4,
       name: "Igel, Maulwurf & Spitzmaus", sci: "Eulipotyphla",
       key: "5.000 Stacheln & Riesen-Appetit!",
       desc: "Unser heimischer Braunbrust-Igel rollt sich bei Gefahr zu einer Stachelkugel zusammen; die Etruskerspitzmaus wiegt unter 2 Gramm!",
@@ -3232,7 +3261,8 @@ body.light .mob-info-btn { color: #fff; }
     baumfarn: { gt: 1.5, pop: 11.2, hist: [[260, 0.2], [150, 1.0], [0, 0.25]] },
     schachtelhalm: { gt: 1.0, pop: 12.8, hist: [[340, 0.1], [305, 1.0], [0, 0.05]] },
     waldkiefer: { gt: 38.0, pop: 11.7, hist: null },
-    fichte_tanne: { gt: 45.0, pop: 11.8, hist: null },
+    tannen: { gt: 17.0, pop: 11.4, hist: null },
+    fichten: { gt: 28.0, pop: 11.6, hist: null },
     laerche: { gt: 12.0, pop: 11.2, hist: null },
     weizen_roggen: { gt: 18.0, pop: 14.5, hist: [[15, 0.01], [0.01, 0.05], [0, 1.0]] },
     reis_mais: { gt: 22.0, pop: 14.6, hist: [[45, 0.01], [0.01, 0.05], [0, 1.0]] },
@@ -4418,8 +4448,9 @@ body.light .mob-info-btn { color: #fff; }
       }
     }
 
-    // Alte Sammel-Knoten aus byId entfernen
+    // Alte Sammel-/Cluster-Knoten aus byId entfernen
     for (const oid in otherState.otherNodes) delete byId[oid];
+    for (const k in byId) if (k.startsWith('grp:')) delete byId[k];
     otherState.otherNodes = Object.create(null);
 
     // Alle Knoten auf dem Pfad der aktuellen Auswahl / Vergleichs pinnen, damit sie nie im 'Weitere'-Ast verschwinden!
@@ -4430,46 +4461,26 @@ body.light .mob-info-btn { color: #fff; }
       while (cur) { pinnedIds.add(cur.id); cur = cur.parent ? byId[cur.parent] : null; }
     });
 
-    // Rekursiv von der Wurzel aus: hat ein Knoten > 5 Kinder (und wurde nicht explizit entbündelt),
-    // behalte die 4 wichtigsten Kinder + fasse alle übrigen in 1 Sammel-Ast 'Weitere (+N)' zusammen!
+    // Rekursiv von der Wurzel aus: max. 7 direkte Abzweigungen pro Knoten!
+    // Größere Arten-/Untergruppen-Fächer werden sauber in Zwischen-Gruppen (≤ 7 pro Ebene) zusammengefasst.
+    const MAX_FAN = 7;
     const finalNodes = [];
     const finalParent = Object.create(null);
     const finalChildren = Object.create(null);
 
-    function walkCompact(node, parentNode) {
-      finalNodes.push(node);
-      finalParent[node.id] = parentNode;
-      finalChildren[node.id] = [];
+    function makeClusterLabel(kids) {
+      const first = (kids[0].name || '?').trim();
+      const last = (kids[kids.length - 1].name || '?').trim();
+      const chA = first.charAt(0).toUpperCase();
+      const chB = last.charAt(0).toUpperCase();
+      return (chA === chB) ? `${chA} (${kids.length})` : `${chA}–${chB} (${kids.length})`;
+    }
 
-      const rawKids = childMap[node.id] || [];
-      if (rawKids.length === 0) return;
-
-      if (rawKids.length <= 5 || otherState.expandedParents.has(node.id)) {
-        rawKids.forEach(ch => {
-          finalChildren[node.id].push(ch);
-          walkCompact(ch, node);
-        });
-        return;
-      }
-
-      // Mehr als 5 Kinder -> die 4 wichtigsten auswählen (ursprüngliche Reihenfolge beibehalten!)
-      const scored = rawKids.map((ch, idx) => ({ ch, idx, score: childImportanceScore(ch, pinnedIds) }));
-      scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
-      const topSet = new Set(scored.slice(0, 4).map(x => x.ch.id));
-      const keptKids = rawKids.filter(ch => topSet.has(ch.id));
-      const bundledKids = rawKids.filter(ch => !topSet.has(ch.id));
-
-      keptKids.forEach(ch => {
-        finalChildren[node.id].push(ch);
-        walkCompact(ch, node);
-      });
-
-      // Sammel-Ast für alle übrigen Kinder bauen!
-      const oid = 'other:' + node.id;
+    function buildClusterNode(gid, parentNode, kids, labelPrefix) {
       const allLeaves = [];
       let sumExtGt = 0, sumPeakGt = 0, minEnd = 99999, maxStartMya = 0, totalWikiSpecies = 0;
       const pops = [];
-      bundledKids.forEach(bk => {
+      kids.forEach(bk => {
         if (bk.allLeaves && bk.allLeaves.length) allLeaves.push(...bk.allLeaves);
         else allLeaves.push(bk);
         sumExtGt += (bk.extantGt || 0);
@@ -4481,24 +4492,29 @@ body.light .mob-info-btn { color: #fff; }
         totalWikiSpecies += (bk.isVirtual ? (bk.wikiLeafCount || 1) : 1);
       });
       if (minEnd === 99999) minEnd = 0;
-      const oMya = Math.min(node.mya - 0.05, Math.max(minEnd + 0.1, maxStartMya));
-      const previewNames = bundledKids.slice(0, 4).map(b => b.name).join(', ');
-      const oNode = {
-        id: oid,
-        parent: node.id,
-        mya: Math.max(0.01, oMya),
+      // Zeitlich sauber zwischen parentNode.mya und maxStartMya einhängen
+      const midMya = maxStartMya + (parentNode.mya - maxStartMya) * 0.45;
+      const gMya = Math.min(parentNode.mya - 0.04, Math.max(minEnd + 0.08, midMya));
+      const previewNames = kids.slice(0, 4).map(b => b.name).join(', ');
+      const rangeLbl = makeClusterLabel(kids);
+      const isExpanded = otherState.expandedParents.has(gid) || kids.some(ch => pinnedIds.has(ch.id));
+      const gNode = {
+        id: gid,
+        parent: parentNode.id,
+        mya: Math.max(0.01, gMya),
         endMya: minEnd,
         effectiveEndMya: minEnd,
-        group: node.group,
-        emoji: '📦',
-        name: `Weitere ${node.name.split(' ')[0]} (+${bundledKids.length})`,
-        sci: `${bundledKids.length} gebündelte Zweige unter ${node.name}`,
-        key: `${bundledKids.length} weitere Zweige (klicken zum Aufklappen)`,
-        desc: `Fasst ${bundledKids.length} weitere Äste unter „${node.name}“ zusammen, damit maximal 5 Äste gleichzeitig abzweigen: u. a. ${previewNames}${bundledKids.length > 4 ? ' …' : ''}.`,
-        fact: 'Klicke oben auf „Alle anzeigen“ (oder doppelklicke den Ast), um alle gebündelten Zweige einzeln aufzufächern!',
-        isOtherBundle: true,
-        bundleParentId: node.id,
-        bundledKids: bundledKids,
+        group: parentNode.group,
+        emoji: isExpanded ? '📂' : '📦',
+        name: `${labelPrefix} ${rangeLbl}`,
+        sci: `${kids.length} Zweige (${totalWikiSpecies.toLocaleString('de-DE')} Arten) unter ${parentNode.name}`,
+        key: `${kids.length} Untergruppen · klicken zum Aufklappen`,
+        desc: `Zwischen-Gruppe mit ${kids.length} Zweigen unter „${parentNode.name}“, damit maximal ${MAX_FAN} Äste gleichzeitig abzweigen: u. a. ${previewNames}${kids.length > 4 ? ' …' : ''}.`,
+        fact: 'Klicke auf „Alle anzeigen“ (oder zoome tiefer hinein), um diese Gruppe weiter aufzufächern!',
+        isOtherBundle: !isExpanded,
+        isGroupCluster: true,
+        bundleParentId: gid,
+        bundledKids: kids,
         allLeaves: allLeaves,
         children: [],
         extantGt: sumExtGt,
@@ -4508,17 +4524,88 @@ body.light .mob-info-btn { color: #fff; }
         peakPop: pops.length ? sumLog10(pops) : 6,
         startPop: pops.length ? sumLog10(pops) - 0.8 : 5.2
       };
-      otherState.otherNodes[oid] = oNode;
-      byId[oid] = oNode;
-      // Sammel-Ast vor Kindern mit höherer Gruppen-Reihenfolge einfügen (z. B. Weitere Säuger vor Primaten/Mensch!)
-      const oRank = GROUP_RANK[oNode.group] || 0;
-      const fc = finalChildren[node.id];
-      const insIdx = fc.findIndex(c => maxGroupRank(c) > oRank);
-      if (insIdx >= 0) fc.splice(insIdx, 0, oNode);
-      else fc.push(oNode);
-      finalNodes.push(oNode);
-      finalParent[oid] = node;
-      finalChildren[oid] = [];
+      byId[gid] = gNode;
+      if (!isExpanded) otherState.otherNodes[gid] = gNode;
+      return { gNode, isExpanded };
+    }
+
+    function attachBucketed(parentNode, kids, prefix, maxSlots, labelPrefix) {
+      if (kids.length <= maxSlots) {
+        kids.forEach(ch => {
+          finalChildren[parentNode.id].push(ch);
+          walkCompact(ch, parentNode);
+        });
+        return;
+      }
+      // Alphabetisch sortieren für intuitive A–Z-Zwischengruppen
+      const sorted = kids.slice().sort((a, b) => (a.name || '').localeCompare(b.name || '', 'de'));
+      const k = Math.max(2, Math.min(maxSlots, Math.ceil(sorted.length / MAX_FAN)));
+      const base = Math.floor(sorted.length / k);
+      const rem = sorted.length % k;
+      let offset = 0;
+      for (let i = 0; i < k; i++) {
+        const sz = base + (i < rem ? 1 : 0);
+        const slice = sorted.slice(offset, offset + sz);
+        offset += sz;
+        if (slice.length === 1) {
+          finalChildren[parentNode.id].push(slice[0]);
+          walkCompact(slice[0], parentNode);
+          continue;
+        }
+        const gid = `grp:${prefix}:${i}`;
+        const { gNode, isExpanded } = buildClusterNode(gid, parentNode, slice, labelPrefix);
+        finalChildren[parentNode.id].push(gNode);
+        finalNodes.push(gNode);
+        finalParent[gid] = parentNode;
+        finalChildren[gid] = [];
+        if (isExpanded) {
+          attachBucketed(gNode, slice, gid, MAX_FAN, labelPrefix);
+        }
+      }
+    }
+
+    function walkCompact(node, parentNode) {
+      finalNodes.push(node);
+      finalParent[node.id] = parentNode;
+      finalChildren[node.id] = [];
+
+      const rawKids = childMap[node.id] || [];
+      if (rawKids.length === 0) return;
+
+      if (rawKids.length <= MAX_FAN) {
+        rawKids.forEach(ch => {
+          finalChildren[node.id].push(ch);
+          walkCompact(ch, node);
+        });
+        return;
+      }
+
+      // Kuratierte Kinder immer direkt behalten; große virtuelle Fächer sauber in ≤ 7 Gruppen bündeln!
+      const curatedKids = rawKids.filter(ch => !ch.isVirtual);
+      const virtKids = rawKids.filter(ch => ch.isVirtual);
+      const shortPrefix = (node.name || '').split(/[\s(]/)[0] || 'Gruppe';
+
+      if (curatedKids.length === 0) {
+        // Reiner Wiki-/Arten-Knoten mit > 7 Kindern -> hierarchische ≤ 7er Zwischengruppen!
+        attachBucketed(node, virtKids, node.id, MAX_FAN, shortPrefix);
+        return;
+      }
+
+      // Gemischter Knoten (kuratierte + virtuelle Kinder, z. B. Nadelbäume): kuratierte direkt + virtuelle in verbleibende Slots (max. 7 gesamt)
+      const slotsForVirt = Math.max(1, MAX_FAN - curatedKids.length);
+      if (curatedKids.length <= MAX_FAN) {
+        curatedKids.forEach(ch => {
+          finalChildren[node.id].push(ch);
+          walkCompact(ch, node);
+        });
+        if (virtKids.length > 0) {
+          attachBucketed(node, virtKids, node.id, slotsForVirt, shortPrefix);
+        }
+        return;
+      }
+
+      // Fallback falls doch ein kuratierter Knoten > 7 Kinder hätte
+      attachBucketed(node, rawKids, node.id, MAX_FAN, shortPrefix);
     }
 
     walkCompact(byId.rna, null);
@@ -6243,7 +6330,7 @@ body.light .mob-info-btn { color: #fff; }
           htmlBtns += `<button id="btnUnbundle" class="btn on">↔ Alle ${n.bundledKids.length} weiteren Zweige zeigen</button>`;
         }
         if (otherState.expandedParents.has(n.id)) {
-          htmlBtns += `<button id="btnRebundle" class="btn">📦 Wieder auf Top 4 + Weitere bündeln</button>`;
+          htmlBtns += `<button id="btnRebundle" class="btn">📦 Gruppe wieder zuklappen</button>`;
         }
         if (isVirtFam && !famAlreadyOpen) {
           htmlBtns += `<button id="btnExpandVirtFam" class="btn on">📚 Alle ${n.wikiLeafCount.toLocaleString('de-DE')} Arten dieser Familie aufklappen</button>`;

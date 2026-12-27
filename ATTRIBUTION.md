@@ -7,7 +7,7 @@
 - **German Wikipedia:** Species article mappings and links ([de.wikipedia.org](https://de.wikipedia.org/)) — License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - **Biomass Estimates:** Based on Bar-On, Y. M., Phillips, R., & Milo, R. (2018), *The biomass distribution on Earth*, PNAS 115(25): 6506–6511, supplemented with paleontological estimates for historical trends and extinct lineages.
 
-## Image Credits (344 Wikimedia Commons Thumbnails)
+## Image Credits (345 Wikimedia Commons Thumbnails)
 
 All thumbnails stored in `stammbaum-daten/thumbs/` originate from [Wikimedia Commons](https://commons.wikimedia.org/) and are used under their respective free licenses (Public Domain, CC0, CC BY, CC BY-SA, GFDL).
 
@@ -119,7 +119,7 @@ All thumbnails stored in `stammbaum-daten/thumbs/` originate from [Wikimedia Com
 | `extremophiles` | Carsten Steger | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg) |
 | `ferns` | Prof. Dr. Otto Wilhelm Thomé | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Illustration_Ophioglossum_vulgatum0.jpg) |
 | `feuersalamander` | Michael Linnenbach | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salamandra_salamandra_Odenwald.jpg) |
-| `fichte_tanne` | The original uploader was MPF at English Wikipedia . | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3APicea_abies.jpg) |
+| `fichten` | The original uploader was MPF at English Wikipedia . | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3APicea_abies.jpg) |
 | `firefly` | Wofl~commonswiki | CC BY-SA 2.0 de | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ALampyris_noctiluca.jpg) |
 | `firmicutes` | No machine-readable author provided. Riccardoariotti assumed (based on copyright claims). | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lattobacilli.jpg) |
 | `first_atoms` | NASA / WMAP Science Team | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WMAP_2012.png) |
@@ -320,6 +320,7 @@ All thumbnails stored in `stammbaum-daten/thumbs/` originate from [Wikimedia Com
 | `stromatolites` | Paul Harrison | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stromatolites_in_Sharkbay.jpg) |
 | `supernovae` | NASA, ESA, CSA, STScI, T. Temim (Princeton University) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Crab_Nebula_(weic2326a).jpg) |
 | `synapsids` | H. Zell | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dimetrodon_incisivum_01.jpg) |
+| `tannen` | Franz Eugen Köhler, Köhler's Medizinal-Pflanzen | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abies_alba_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-001.jpg) |
 | `tardigrades` | Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012) | CC BY 2.5 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png) |
 | `tetrapods` | Petter Bøckman | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AExtant_tetrapoda.jpg) |
 | `theria` | Anagoria | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Myrmecophaga_tridactyla,_Pantanal_region,_Brazil_(cropped).jpg) |
